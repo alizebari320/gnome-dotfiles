@@ -67,7 +67,7 @@ Alpha-gnome1/
 
 ```bash
 git clone https://github.com/<your-user>/Alpha-gnome1.git
-cd gnome-dotfiles
+cd Alpha-gnome1
 ./install.sh
 ```
 
