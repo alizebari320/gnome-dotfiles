@@ -1,0 +1,17 @@
+user-theme@gnome-shell-extensions.gcampax.github.com
+modernclock@gnome-port
+caffeine@patapon.info
+tinted-shell@pakovm
+InternetSpeedMeter@alshakib.dev
+rounded-windows@marcosgt.github.io
+blur-my-shell@aunetx
+just-perfection-desktop@just-perfection
+Vitals@CoreCoding.com
+CoverflowAltTab@palatis.blogspot.com
+burn-my-windows@schneegans.github.com
+trayIconsReloaded@selfmade.pl
+draw-on-gnome@daveprowse.github.io
+apps-menu@gnome-shell-extensions.gcampax.github.com
+background-logo@fedorahosted.org
+launch-new-instance@gnome-shell-extensions.gcampax.github.com
+places-menu@gnome-shell-extensions.gcampax.github.com
