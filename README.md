@@ -51,7 +51,7 @@ UI: **themes, cursor, extensions, extension configs, and keybindings**.
 ## 📂 Repository Layout
 
 ```
-gnome-dotfiles/
+Alpha-gnome1/
 ├── settings/
 │   ├── gnome-full.dconf          # full GNOME dconf dump (privacy-scrubbed)
 │   ├── enabled-extensions.txt    # currently enabled extensions
@@ -66,7 +66,7 @@ gnome-dotfiles/
 ## 🚀 Install (restore on a new machine)
 
 ```bash
-git clone https://github.com/<your-user>/gnome-dotfiles.git
+git clone https://github.com/<your-user>/Alpha-gnome1.git
 cd gnome-dotfiles
 ./install.sh
 ```
